@@ -1,0 +1,10 @@
+flask>=3.0
+opencv-python-headless>=4.9
+ultralytics>=8.0
+requests>=2.31
+picamera2
+adafruit-circuitpython-dht
+gpiozero
+lgpio
+pyngrok
+python-dotenv

@@ -1,0 +1,24 @@
+# Jangan pernah commit file ini ke GitHub
+.env
+
+# Log dan foto deteksi (bisa besar)
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Model file (besar, simpan terpisah)
+*.pt
+*.onnx
+*.tflite
+
+# OS files
+.DS_Store
+Thumbs.db
